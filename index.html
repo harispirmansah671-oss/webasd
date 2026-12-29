@@ -144,10 +144,10 @@
     <div class="container contact">
       <h2 class="section__title">Mari Berkolaborasi</h2>
       <p class="section__lead">Punya ide proyek? Kirim pesan dan mari kita wujudkan bersama.</p>
-      <form class="contact__form" id="contactForm">
-        <input type="text" placeholder="Nama Anda" required />
-        <input type="email" placeholder="Email Anda" required />
-        <textarea rows="4" placeholder="Pesan Anda" required></textarea>
+      <form action="https://formspree.io/f/xgaydnye" method="POST" class="contact__form" id="contactForm">
+        <input type="text" name="name" placeholder="Nama Anda" required />
+        <input type="email" name="email" placeholder="Email Anda" required />
+        <textarea name="message" rows="4" placeholder="Pesan Anda" required></textarea>
         <button type="submit" class="btn btn--primary">Kirim Pesan</button>
         <p class="form__msg" id="formMsg"></p>
       </form>
