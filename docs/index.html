@@ -1,1 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Haris</title>
+  <meta name="description" content="Landing page portofolio modern dengan tema gelap elegan." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#hero" class="logo">H<span>.</span></a>
+      <nav class="nav" id="nav">
+        <a href="#about">Tentang</a>
+        <a href="#skills">Keahlian</a>
+        <a href="#projects">Proyek</a>
+        <a href="https://www.smkn1katapang.sch.id" target="_blank" rel="noopener">Sekolah</a>
+        <a href="#contact">Kontak</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
 
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <p class="eyebrow">Halo, saya</p>
+        <h1 class="hero__title">Haris <span class="gradient">Developer</span></h1>
+        <p class="hero__subtitle">
+          Saya membangun pengalaman digital yang cepat, elegan, dan berkesan —
+          dari antarmuka web hingga aplikasi yang siap produksi.
+        </p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">Lihat Proyek</a>
+          <a href="#contact" class="btn btn--ghost">Hubungi Saya</a>
+        </div>
+        <p class="socials-note">* Akun media sosial di atas adalah akun personal saya.</p>
+        <div class="hero__socials">
+          <a href="https://instagram.com/black_bridd" target="_blank" rel="noopener" class="social-btn" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919C8.416 2.175 8.796 2.163 12 2.163zm0 1.441c-3.148 0-3.519.012-4.766.069-2.509.114-3.87 1.475-3.985 3.984-.058 1.248-.069 1.62-.069 4.767 0 3.148.012 3.519.069 4.767.115 2.508 1.476 3.869 3.985 3.984 1.247.057 1.618.069 4.766.069 3.149 0 3.52-.012 4.767-.069 2.508-.115 3.869-1.476 3.985-3.984.057-1.248.069-1.619.069-4.767 0-3.148-.012-3.519-.069-4.767-.116-2.508-1.477-3.869-3.985-3.984-1.247-.057-1.618-.069-4.767-.069zM5.838 12a6.162 6.162 0 1 1 12.324 0 6.162 6.162 0 0 1-12.324 0zM12 16.723a4.723 4.723 0 1 0 0-9.446 4.723 4.723 0 0 0 0 9.446zm6.162-11.216a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+            black_bridd
+          </a>
+          <a href="https://tiktok.com/@zeeirooooo" target="_blank" rel="noopener" class="social-btn" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+            zeeirooooo
+          </a>
+        </div>
+        <div class="hero__stats">
+          <div><strong>5+</strong><span>Tahun Pengalaman</span></div>
+          <div><strong>40+</strong><span>Proyek Selesai</span></div>
+          <div><strong>20+</strong><span>Klien Puas</span></div>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <div class="orb orb--1"></div>
+        <div class="orb orb--2"></div>
+        <div class="card-glass">
+          <div class="code">
+            <span class="code__line"><span class="k">const</span> dev = {</span>
+            <span class="code__line">  name: <span class="s">"Haris"</span>,</span>
+            <span class="code__line">  role: <span class="s">"Frontend"</span>,</span>
+            <span class="code__line">  passion: <span class="s">"UI/UX"</span></span>
+            <span class="code__line">};</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section__title">Tentang Saya</h2>
+      <p class="section__lead">
+        Saya adalah developer yang fokus pada pengalaman pengguna dan detail visual.
+        Saya percaya bahwa kode yang bersih dan desain yang indah berjalan beriringan.
+      </p>
+      <div class="about__grid">
+        <div class="about__card">
+          <h3>Desain</h3>
+          <p>Antarmuka yang intuitif, konsisten, dan memikat dengan perhatian pada setiap pixel.</p>
+        </div>
+        <div class="about__card">
+          <h3>Performa</h3>
+          <p>Aplikasi cepat, ringan, dan dioptimalkan untuk semua perangkat dan jaringan.</p>
+        </div>
+        <div class="about__card">
+          <h3>Kolaborasi</h3>
+          <p>Komunikasi jelas, iterasi cepat, dan hasil yang melebihi ekspektasi.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section section--alt" id="skills">
+    <div class="container">
+      <h2 class="section__title">Keahlian</h2>
+      <div class="skills">
+        <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>TypeScript</span>
+        <span>React</span><span>Vue</span><span>Tailwind</span><span>Node.js</span>
+        <span>Git</span><span>Figma</span><span>REST API</span><span>Responsive Design</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section__title">Proyek Terpilih</h2>
+      <div class="projects">
+        <article class="project">
+          <div class="project__thumb"></div>
+          <h3>Dashboard Analytics</h3>
+          <p>Dashboard real-time dengan visualisasi data interaktif dan performa tinggi.</p>
+          <div class="project__tags"><span>React</span><span>D3.js</span></div>
+        </article>
+        <article class="project">
+          <div class="project__thumb project__thumb--2"></div>
+          <h3>E-commerce App</h3>
+          <p>Toko online dengan checkout mulus dan integrasi pembayaran.</p>
+          <div class="project__tags"><span>Vue</span><span>Node</span></div>
+        </article>
+        <article class="project">
+          <div class="project__thumb project__thumb--3"></div>
+          <h3>Design System</h3>
+          <p>Komponen UI reusable dengan dokumentasi lengkap.</p>
+          <div class="project__tags"><span>Storybook</span><span>CSS</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section--alt" id="contact">
+    <div class="container contact">
+      <h2 class="section__title">Mari Berkolaborasi</h2>
+      <p class="section__lead">Punya ide proyek? Kirim pesan dan mari kita wujudkan bersama.</p>
+      <form action="https://formspree.io/f/xgaydnye" method="POST" class="contact__form" id="contactForm">
+        <input type="text" name="name" placeholder="Nama Anda" required />
+        <input type="email" name="email" placeholder="Email Anda" required />
+        <textarea name="message" rows="4" placeholder="Pesan Anda" required></textarea>
+        <button type="submit" class="btn btn--primary">Kirim Pesan</button>
+        <p class="form__msg" id="formMsg"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Haris. Dibuat dengan HTML, CSS, dan JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
