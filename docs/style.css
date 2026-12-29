@@ -126,6 +126,14 @@ body {
 .project h3 { margin-bottom: 6px; }
 .project p { color: var(--muted); font-size: .95rem; margin-bottom: 12px; }
 .project__tags { display: flex; gap: 8px; }
+.project__links { display: flex; gap: 10px; margin-top: 14px; }
+.project__links a { font-size: .85rem; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--border); color: var(--muted); text-decoration: none; transition: border-color .2s, color .2s; }
+.project__links a:hover { border-color: var(--accent); color: var(--accent-2); }
+.testimonials { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.testimonial { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; }
+.testimonial p { color: var(--text); font-style: italic; margin-bottom: 12px; }
+.testimonial cite { color: var(--muted); font-size: .85rem; }
+.contact__email { color: var(--accent-2); font-weight: 600; margin-bottom: 16px; }
 .project__tags span { font-size: .75rem; padding: 4px 10px; border-radius: 999px; background: var(--bg-soft); border: 1px solid var(--border); color: var(--muted); }
 
 /* Contact */
