@@ -66,6 +66,8 @@ body {
 .btn--ghost { border-color: var(--border); color: var(--text); background: transparent; }
 .btn--ghost:hover { border-color: var(--accent); }
 .hero__stats { display: flex; gap: 32px; }
+.hero__stats div { position: relative; padding-left: 14px; }
+.hero__stats div::before { content: ""; position: absolute; left: 0; top: 6px; width: 3px; height: 28px; background: var(--gradient); border-radius: 2px; }
 .hero__stats div { display: flex; flex-direction: column; }
 .hero__stats strong { font-size: 1.5rem; }
 .hero__stats span { color: var(--muted); font-size: .85rem; }
