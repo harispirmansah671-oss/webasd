@@ -138,6 +138,9 @@ body {
 .contact__form input:focus, .contact__form textarea:focus { outline: none; border-color: var(--accent); }
 .form__msg { color: var(--accent-2); font-weight: 500; min-height: 1.2em; }
 
+/* Social note */
+.socials-note { color: var(--muted); font-size: .85rem; font-style: italic; margin-bottom: 12px; }
+
 /* Social buttons */
 .hero__socials { display: flex; gap: 12px; flex-wrap: wrap; }
 .social-btn {
