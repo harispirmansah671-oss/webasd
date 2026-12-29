@@ -44,10 +44,24 @@ revealTargets.forEach((el) => {
 // Contact form
 const form = document.getElementById("contactForm");
 const formMsg = document.getElementById("formMsg");
-form.addEventListener("submit", (e) => {
+form.addEventListener("submit", async (e) => {
   e.preventDefault();
-  formMsg.textContent = "Terima kasih! Pesan Anda telah terkirim.";
-  form.reset();
+  formMsg.textContent = "Mengirim...";
+  try {
+    const res = await fetch(form.action, {
+      method: "POST",
+      body: new FormData(form),
+      headers: { Accept: "application/json" },
+    });
+    if (res.ok) {
+      formMsg.textContent = "Terima kasih! Pesan Anda telah terkirim.";
+      form.reset();
+    } else {
+      formMsg.textContent = "Gagal mengirim. Coba lagi.";
+    }
+  } catch {
+    formMsg.textContent = "Gagal mengirim. Coba lagi.";
+  }
   setTimeout(() => (formMsg.textContent = ""), 4000);
 });
 
